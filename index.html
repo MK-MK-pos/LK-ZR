@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Timofey4ik1337 &amp; Emir0pa — Legal English Through Film</title>
+<meta name="description" content="Learn legal English with 15 classic courtroom films: key vocabulary, study notes, favorites, a topic quiz and community ratings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="preloader">
+  <div class="preloader__inner">
+    <div class="preloader__title">Timofey4ik1337 &amp; Emir0pa</div>
+    <div class="preloader__subtitle">The court is now in session</div>
+    <div class="preloader__track"><div class="preloader__bar" id="preloaderBar"></div></div>
+    <div class="preloader__percentage" id="preloaderPercent">0%</div>
+    <div class="preloader__signature">Created with passion by Timofey4ik1337 &amp; Emir0pa</div>
+  </div>
+</div>
+
+<div class="signature">Timofey4ik1337 &amp; Emir0pa • Legal English Through Film</div>
+
+<header class="site-header">
+  <h1>Timofey4ik1337 <span class="amp">&amp;</span> Emir0pa</h1>
+  <p class="site-header__sub">Learn legal English from the world's best courtroom films</p>
+</header>
+
+<section class="toolbar">
+  <div class="toolbar__genre">
+    <button class="genre-btn active" data-genre="Criminal Law">Criminal Trials</button>
+    <button class="genre-btn" data-genre="Rights & Justice">Rights &amp; Justice</button>
+    <button class="genre-btn" data-genre="Civil & Family">Civil &amp; Family Law</button>
+    <button class="genre-btn" data-genre="Legal Practice">Legal Practice</button>
+    <button class="genre-btn" data-genre="Favorites">My Study List</button>
+  </div>
+  <input type="text" class="toolbar__search" id="searchInput" placeholder="Search by film title, topic or legal term…" aria-label="Search films">
+  <select class="toolbar__sort" id="sortSelect" aria-label="Sort films">
+    <option value="name">Sort by title (A–Z)</option>
+    <option value="year">Sort by year (newest first)</option>
+    <option value="rating">Sort by rating (highest first)</option>
+  </select>
+</section>
+
+<main class="main-container">
+
+  <section class="featured">
+    <div class="featured__info">
+      <h2 id="featuredTitle">Today's Case Study</h2>
+      <div class="featured__desc-wrapper"><p id="featuredDesc">Pick a film to see what legal English it can teach you.</p></div>
+      <div class="featured__actions">
+        <button id="featuredOpen" class="btn-primary">Open study notes</button>
+        <button id="featuredRandom" class="btn-outline">Random case</button>
+      </div>
+      <div class="featured__quick">
+        <button class="quick-btn" data-movie="angrymen">12 Angry Men</button>
+        <button class="quick-btn" data-movie="goodmen">A Few Good Men</button>
+        <button class="quick-btn" data-movie="vinny">My Cousin Vinny</button>
+        <button class="quick-btn" data-movie="verdict">The Verdict</button>
+      </div>
+    </div>
+    <div class="featured__poster" id="featuredPoster"><span>⚖</span></div>
+  </section>
+
+  <div class="carousel-wrapper"><div class="carousel" id="carousel"></div></div>
+
+  <section class="rating-section">
+    <div class="rating-section__left">
+      <h2>Rate this study portal</h2>
+      <p>Tell other learners how useful you find it. One vote per visitor.</p>
+      <div id="ratingMessage" class="rating-message"></div>
+      <div class="rating-stars" id="ratingStars">
+        <span class="star" data-value="1">☆</span><span class="star" data-value="2">☆</span><span class="star" data-value="3">☆</span><span class="star" data-value="4">☆</span><span class="star" data-value="5">☆</span>
+      </div>
+      <div id="ratingFeedback" class="rating-feedback"></div>
+      <div class="rating-stats">
+        <span>Average rating: <span id="globalRatingValue">0</span> / 5</span>
+        <span>Total votes: <span id="globalVotes">0</span></span>
+      </div>
+    </div>
+    <aside class="fact-card" data-fact><div class="fact-card__title">Did you know?</div><p class="fact-card__text"></p><button class="fact-card__btn" type="button">Another fact</button></aside>
+  </section>
+
+  <section class="quiz-section">
+    <div class="quiz-section__left">
+      <h2>Find your first film</h2>
+      <p>Choose what you want to study and we will suggest where to start.</p>
+      <div class="quiz-options">
+        <label class="quiz-option"><input type="checkbox" data-target="Criminal Law"> Criminal procedure: arrests, pleas, evidence and verdicts</label>
+        <label class="quiz-option"><input type="checkbox" data-target="Rights & Justice"> Constitutional rights, prejudice and military justice</label>
+        <label class="quiz-option"><input type="checkbox" data-target="Civil & Family"> Lawsuits, damages, discrimination and custody</label>
+        <label class="quiz-option"><input type="checkbox" data-target="Legal Practice"> Everyday practice: objections, ethics and strategy</label>
+        <label class="quiz-option"><input type="checkbox" data-target="Classic"> Classic films before 1985 with formal courtroom language</label>
+        <label class="quiz-option"><input type="checkbox" data-target="Easier"> Easier listening (B2 level) to start with</label>
+      </div>
+      <button id="quizSubmit" class="btn-primary">Suggest films</button>
+      <div id="quizResult" class="quiz-result"></div>
+    </div>
+    <aside class="fact-card" data-fact><div class="fact-card__title">Did you know?</div><p class="fact-card__text"></p><button class="fact-card__btn" type="button">Another fact</button></aside>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Timofey4ik1337 &amp; Emir0pa — Legal English Through Film. Your favorites and likes are stored only in your browser.</p>
+  <p class="footer__note">For language learning only. Nothing on this site is legal advice.</p>
+</footer>
+
+<div class="modal" id="movieModal">
+  <div class="modal__card">
+    <div class="modal__poster"><img id="modalPosterImg" src="" alt="Film cover"></div>
+    <div class="modal__content">
+      <h2 id="modalTitle" class="modal__title">Film title</h2>
+      <div class="modal__meta" id="modalMeta"></div>
+      <div class="modal__desc-wrapper"><p id="modalDesc" class="modal__desc"></p></div>
+      <div class="modal__cast" id="modalCast"></div>
+      <div class="modal__actions">
+        <button id="modalTrailer" class="btn-primary small">Watch trailer on YouTube</button>
+        <button id="modalLike" class="btn-outline small">Like</button>
+        <button id="modalFav" class="btn-outline small">Add to study list</button>
+        <button id="modalClose" class="btn-outline small">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
